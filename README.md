@@ -5,4 +5,5 @@ Each guide sits in its own folder, newest first. Every step links to the officia
 
 ## Guides
 
+- [Keep Claude Code's GitHub tools off main](2026-12-18-keep-claude-code-s-github-tools-off-your-main/README.md) · 2026-12-18
 - [Set up Code Mode in Claude Code](2026-11-24-code-mode-claude-writes-code-that-calls-your-mcp/README.md) · 2026-11-24
